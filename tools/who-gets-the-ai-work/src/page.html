@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex,nofollow" />
+<title>Who Gets the AI Work?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --coral:#C9472F; --coral-deep:#A93A25; --wash:#FBEAE4; --bg:#F7F5F4; --paper:#FFFFFF;
+    --ink:#1A1A1A; --muted:#5A5A5E; --muted-2:#6E6E73; --rule:#D9D7DE; --rule-2:#C5C4CB;
+    --serif:"Gelasio", Georgia, "Times New Roman", serif;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:var(--serif);font-size:17px;line-height:1.55;-webkit-font-smoothing:antialiased}
+  header.site{background:var(--paper);border-bottom:1px solid var(--rule);padding:22px 36px 14px;position:sticky;top:0;z-index:20}
+  header.site::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,var(--coral) 0%,var(--coral) 38%,transparent 38%)}
+  .eyebrow{letter-spacing:.22em;color:var(--coral);font-size:13px;text-transform:uppercase;margin-bottom:6px}
+  h1{font-weight:400;color:var(--coral);margin:0;font-size:clamp(30px,4vw,46px);line-height:1}
+  .subtitle{font-style:italic;color:var(--muted);font-size:16px;margin:6px 0 0}
+  nav{max-width:1080px;margin:22px auto 0;padding:0 24px;display:flex;flex-wrap:wrap;gap:6px}
+  nav button{border:1px solid var(--rule-2);background:var(--paper);color:var(--muted);padding:7px 12px;font:inherit;font-size:14px;border-radius:2px;cursor:pointer}
+  nav button[aria-current="true"]{background:var(--coral);border-color:var(--coral);color:#fff}
+  main{max-width:1080px;margin:0 auto;padding:10px 24px 40px}
+  .screen{display:none}.screen.on{display:block}
+  h2{font-weight:400;color:var(--coral);font-size:30px;margin:26px 0 8px}
+  h3{font-weight:600;font-size:18px;margin:18px 0 6px}
+  .lede{font-size:18px;color:var(--ink);max-width:62ch}
+  .panel{background:var(--paper);border:1px solid var(--rule);padding:16px 18px;margin:14px 0;border-radius:2px}
+  .note{background:var(--wash);border-left:3px solid var(--coral);padding:12px 16px;margin:14px 0;font-size:16px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media (max-width:760px){.grid2{grid-template-columns:1fr}}
+  label.ctl{display:block;font-weight:600;font-size:15px;margin-bottom:6px}
+  input[type=range]{width:100%;accent-color:var(--coral)}
+  select{font:inherit;font-size:15px;padding:6px;width:100%}
+  .seg{display:inline-flex;border:1px solid var(--rule-2);border-radius:2px;overflow:hidden}
+  .seg button{border:0;background:var(--paper);padding:7px 12px;font:inherit;font-size:14px;cursor:pointer;color:var(--muted)}
+  .seg button.on{background:var(--coral);color:#fff}
+  .stat{display:flex;gap:28px;margin-top:8px;flex-wrap:wrap}
+  .k{font-size:13px;color:var(--muted-2);letter-spacing:.06em;text-transform:uppercase}
+  .val{font-size:24px;color:var(--ink)}
+  table{width:100%;border-collapse:collapse;background:var(--paper);font-size:15px}
+  th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:left;vertical-align:top}
+  th{font-weight:600;color:var(--muted)}
+  td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  tr.truth td{background:var(--wash);font-weight:600}
+  .tbl-scroll{overflow-x:auto;margin:12px 0}
+  .bar{display:inline-block;height:10px;background:var(--coral);vertical-align:middle;margin-right:8px}
+  .bar.alt{background:var(--muted-2)}
+  .spread{color:var(--muted-2);font-size:13px}
+  .btn{border:1px solid var(--coral);background:var(--coral);color:#fff;padding:9px 16px;font:inherit;font-size:14px;letter-spacing:.08em;border-radius:2px;cursor:pointer}
+  .btn:hover{background:var(--coral-deep)}
+  .btnrow{margin:22px 0}
+  .prov ul{margin:6px 0 12px 18px;padding:0}
+  footer{max-width:1080px;margin:0 auto;padding:18px 24px 50px;font-size:14px;color:var(--muted);border-top:1px solid var(--rule)}
+  footer a{color:var(--coral)}
+</style>
+</head>
+<body>
+<header class="site">
+  <div class="eyebrow">A companion to Yeah, Yeah, But… and Therefore</div>
+  <h1>Who Gets the AI Work?</h1>
+  <p class="subtitle">Allocating consequential AI work, and finding out whether it causes promotion</p>
+</header>
+<nav id="nav"></nav>
+<main>
+
+<section class="screen on" data-k="frame">
+  <h2>Before you start</h2>
+  <p class="lede">A software firm of 400 employees has more consequential AI work than it can give everyone: pilot roles, protected time to build with new tools, and a seat in the meetings where those tools are judged. Someone has to decide who gets it.</p>
+  <p class="lede">This tool asks two questions. The first is about allocation: which rule decides who gets the work, and what that rule does to the mix of employees who get it. The second is about cause: when employees who get the work are later promoted more often, how much of that gap is the work itself.</p>
+  <div class="note">The firm, its employees and every number here are fictional. You set the true effect of the work on promotion yourself, so you can see which comparisons recover it and which do not. A simulation checks a design; it is not evidence about any real firm.</div>
+  <h3>The firm</h3>
+  <div class="panel prov" id="firmTbl"></div>
+  <div class="btnrow"><button class="btn" data-go="alloc">Start</button></div>
+</section>
+
+<section class="screen" data-k="alloc">
+  <h2>Who gets the work</h2>
+  <p class="lede">Choose a rule and how many employees it funds. The firm has 12,000 hours of protected time for the year, so funding more employees gives each of them less.</p>
+  <div class="grid2">
+    <div class="panel">
+      <label class="ctl" for="rule">Allocation rule</label>
+      <select id="rule"></select>
+      <p class="spread" id="ruleDesc"></p>
+    </div>
+    <div class="panel">
+      <label class="ctl" for="k">Employees funded</label>
+      <input type="range" id="k" min="20" max="200" step="10" value="60">
+      <div class="stat"><div><div class="k">Employees</div><div class="val" id="kV"></div></div><div><div class="k">Hours each</div><div class="val" id="hV"></div></div></div>
+    </div>
+  </div>
+  <p class="spread">Counts and shares are averages over 500 draws of the same firm, so they show what each rule does by design rather than by the luck of one draw.</p>
+  <div class="tbl-scroll"><table id="benchTbl"><thead><tr><th>Rule</th><th>Where the work lands</th><th class="n">Women among those funded</th></tr></thead><tbody></tbody></table></div>
+  <div class="note">No rule here mentions gender. Women are 48.5% of the firm but 27.1% of engineering, product and design, so a rule that favors that group, by name or through a score technical staff do well on, funds fewer women without saying so. A rule can be blind to identity and still sort by it.</div>
+  <div class="btnrow"><button class="btn" data-go="cause">Next: does the work cause promotion?</button></div>
+</section>
+
+<section class="screen" data-k="cause">
+  <h2>Does the work cause promotion?</h2>
+  <p class="lede">The firm gives the work to the employees it already expects to rise and to its technical staff. Two years later, employees who got the work have been promoted more often than those who did not. Set the true effect below and compare what each analysis reports. Each estimate is the average across 500 simulated firms built the same way, with the range that holds the middle 90% of them.</p>
+  <div class="grid2">
+    <div class="panel">
+      <label class="ctl" for="b">True effect of the work on promotion (simulated truth)</label>
+      <input type="range" id="b" min="0" max="0.15" step="0.01" value="0.08">
+      <div class="stat"><div><div class="k">Percentage points</div><div class="val" id="bV"></div></div></div>
+    </div>
+    <div class="panel">
+      <label class="ctl">How the work leads to promotion</label>
+      <div class="seg" id="world"><button data-v="visibility" class="on">Visibility</button><button data-v="augmentation">Augmentation</button></div>
+      <p class="spread" id="worldDesc"></p>
+    </div>
+  </div>
+  <div class="tbl-scroll"><table id="causeTbl"><thead><tr><th>Analysis</th><th>What it compares</th><th class="n">Estimate</th><th class="n">Middle 90% of firms</th></tr></thead><tbody></tbody></table></div>
+  <div class="note" id="causeRead"></div>
+  <h3>Two further checks on the pilot</h3>
+  <div class="tbl-scroll"><table id="checkTbl"><thead><tr><th>Check</th><th>What it shows</th><th class="n">Estimate</th><th class="n">Middle 90% of firms</th></tr></thead><tbody></tbody></table></div>
+  <div class="note" id="checkRead"></div>
+  <div class="btnrow"><button class="btn" data-go="roll">Next: roll it out</button></div>
+</section>
+
+<section class="screen" data-k="roll">
+  <h2>Roll it out</h2>
+  <p class="lede">After the pilot, the firm gives the work to everyone in two waves: half the firm this year, the other half next year. Before anyone had the work, last year's promotions were already on record.</p>
+  <div class="grid2">
+    <div class="panel">
+      <label class="ctl">Who goes first</label>
+      <div class="seg" id="order"><button data-v="random" class="on">A random half</button><button data-v="techfirst">Engineering first</button></div>
+    </div>
+    <div class="panel">
+      <label class="ctl" for="bar">Roll out only if the pilot shows at least</label>
+      <input type="range" id="bar" min="0" max="0.2" step="0.01" value="0.10">
+      <div class="stat"><div><div class="k">Percentage points</div><div class="val" id="barV"></div></div></div>
+    </div>
+  </div>
+  <div class="tbl-scroll"><table id="rollTbl"><thead><tr><th>Comparison</th><th>What it compares</th><th class="n">Estimate</th><th class="n">Middle 90% of firms</th></tr></thead><tbody></tbody></table></div>
+  <div class="note" id="rollRead"></div>
+  <h3>When the rollout waits on the pilot</h3>
+  <div class="tbl-scroll"><table id="gateTbl"><tbody></tbody></table></div>
+  <div class="note" id="gateRead"></div>
+  <div class="btnrow"><button class="btn" data-go="imprint">Next: run it forward</button></div>
+</section>
+
+<section class="screen" data-k="imprint">
+  <h2>Run it forward</h2>
+  <p class="lede">Return to the rule and the number of employees you chose. Carry that allocation forward five years and watch who becomes visible, who stays and who applies next.</p>
+  <div class="note">This is a thought experiment about a mechanism, not a forecast. The three settings below are illustrative and were chosen to make the mechanism visible. Change them and see what the story depends on.</div>
+  <div class="panel grid2">
+    <div><label class="ctl" for="p1">Visibility premium (advancement, funded against not funded)</label><input type="range" id="p1" min="10" max="40" step="1" value="20"><div class="val" id="p1v"></div></div>
+    <div><label class="ctl" for="p2">Retention gap (extra yearly departures among the unfunded)</label><input type="range" id="p2" min="0" max="15" step="1" value="6"><div class="val" id="p2v"></div></div>
+  </div>
+  <div class="panel"><label class="ctl" for="p3">Prototype effect (how far new hiring follows who succeeded)</label><input type="range" id="p3" min="0" max="100" step="5" value="55"><div class="val" id="p3v"></div></div>
+  <div class="tbl-scroll"><table id="impTbl"><thead><tr><th>Year</th><th class="n">Women among those funded</th><th class="n">Women in the firm</th><th>Compared with the start</th></tr></thead><tbody></tbody></table></div>
+  <div class="btnrow"><button class="btn" data-go="debrief">Close the loop</button></div>
+</section>
+
+<section class="screen" data-k="debrief">
+  <h2>Debrief</h2>
+  <div class="panel"><h3>What you chose</h3><div id="recall"></div></div>
+  <h3>Three questions</h3>
+  <ol>
+    <li>Your rule made no reference to gender. Where did the women's share among those funded come from, if not from the rule?</li>
+    <li>The naive comparison overstated the effect of the work. Which of the firm's own habits produced that overstatement, and which analysis removed it?</li>
+    <li>A pilot that clears a bar tends to look better than the rollout that follows. What would you tell a leadership team before it reads a pilot's result?</li>
+  </ol>
+  <div class="note">Allocation and cause are different questions with one connection between them. The rule that decides who gets the work is also the rule that decides whether a simple comparison can be believed.</div>
+</section>
+
+</main>
+<footer>
+  <p>The firm, its employees and its figures are fictional and were created for teaching; every estimate is computed in your browser from a simulation whose true effect you set. This tool adapts a teaching simulator developed with Ahmmad Brown and Amie Ninh.</p>
+  <p>Companion to <strong>Yeah, Yeah, But… and Therefore</strong> (Christopher I. Rider, Ross School of Business, University of Michigan). Companion site: <a href="https://yeahyeahbut.org">yeahyeahbut.org</a>. Companion tools: <a href="https://differences-in-inferences.netlify.app">Differences-in-Inferences</a> &middot; <a href="https://numerical-narratives.netlify.app">Numerical Narratives</a> &middot; <a href="https://contributing.netlify.app">Contribution Architecture</a>. License: code under PolyForm Noncommercial 1.0.0; text and figures under CC BY-NC-ND 4.0. &copy; 2026 Christopher I. Rider.</p>
+</footer>
+<script>
+/*__CORE__*/
+</script>
+<script>
+"use strict";
+const pct = v => (100 * v).toFixed(1) + "%";
+const pts = v => (100 * v).toFixed(1);
+const HOURS = 12000;
+const REPS = 500;
+const $ = id => document.getElementById(id);
+
+/* ---------- navigation ---------- */
+const screens = [...document.querySelectorAll(".screen")];
+const TITLES = { frame:"Before you start", alloc:"Who gets the work", cause:"Does it cause promotion?", roll:"Roll it out", imprint:"Run it forward", debrief:"Debrief" };
+screens.forEach(s => { const b = document.createElement("button"); b.textContent = TITLES[s.dataset.k]; b.onclick = () => show(s.dataset.k); $("nav").appendChild(b); });
+function show(k) {
+  screens.forEach(s => s.classList.toggle("on", s.dataset.k === k));
+  [...$("nav").children].forEach((b, i) => b.setAttribute("aria-current", screens[i].dataset.k === k));
+  if (k === "cause") drawCause();
+  if (k === "roll") drawRoll();
+  if (k === "imprint") drawImprint();
+  if (k === "debrief") drawRecall();
+  window.scrollTo(0, 0);
+}
+document.querySelectorAll("[data-go]").forEach(b => b.onclick = () => show(b.dataset.go));
+[...$("nav").children][0].setAttribute("aria-current", "true");
+function seg(id, cb) { const el = $(id); el.querySelectorAll("button").forEach(b => b.onclick = () => { el.querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); cb(b.dataset.v); }); }
+
+/* ---------- the firm ---------- */
+$("firmTbl").innerHTML = "<table><thead><tr><th>Group</th><th class='n'>People</th><th class='n'>Women</th><th class='n'>Women's share</th></tr></thead><tbody>" +
+  FIRM.groups.map(g => `<tr><td>${g.label}</td><td class="n">${g.n}</td><td class="n">${g.women}</td><td class="n">${pct(g.women / g.n)}</td></tr>`).join("") +
+  `<tr><td><b>The firm</b></td><td class="n"><b>${FIRM.n}</b></td><td class="n"><b>${FIRM.women}</b></td><td class="n"><b>${pct(FIRM.women / FIRM.n)}</b></td></tr></tbody></table>`;
+
+/* ---------- allocation bench: one firm, drawn once ---------- */
+const RULES = [
+  { k:"status", label:"Who the firm already expects to rise", desc:"Fund the employees on the high-potential list first, then technical staff. This is how the firm allocates today." },
+  { k:"proficiency", label:"Current AI proficiency", desc:"Fund the employees who already know most about the tools. Technical staff score higher on average." },
+  { k:"rating", label:"Highest prior performance rating", desc:"Fund the employees with the best ratings on record." },
+  { k:"proportional", label:"The same share of every group", desc:"Fund the same proportion of each group, chosen at random within it." },
+  { k:"lottery", label:"Lottery among volunteers", desc:"Anyone can apply; a draw decides who is funded. About four in ten apply, and stronger performers apply more often." },
+  { k:"random", label:"Random draw from everyone", desc:"A benchmark, not a recommendation." },
+];
+const BENCH = {};
+function benchStats(rule, k) { const key = rule + ":" + k; if (!BENCH[key]) BENCH[key] = bench(rule, k, 500, 20261201); return BENCH[key]; }
+RULES.forEach(r => { const o = document.createElement("option"); o.value = r.k; o.textContent = r.label; $("rule").appendChild(o); });
+$("rule").value = "status";
+function drawAlloc() {
+  const k = +$("k").value;
+  $("kV").textContent = k; $("hV").textContent = Math.round(HOURS / k);
+  $("ruleDesc").textContent = RULES.find(r => r.k === $("rule").value).desc;
+  const tb = $("benchTbl").querySelector("tbody"); tb.innerHTML = "";
+  RULES.forEach(r => {
+    const s = benchStats(r.k, k), w = s.women;
+    const tr = document.createElement("tr");
+    if (r.k === $("rule").value) tr.style.background = "var(--wash)";
+    tr.innerHTML = `<td>${r.label}</td><td>engineering, product and design <b>${Math.round(s.tech)}</b> &middot; implementation and customer success <b>${Math.round(s.impl)}</b> &middot; other <b>${Math.round(s.other)}</b>${s.funded < k - 0.5 ? ` <span class="spread">(about ${Math.round(s.funded)} apply)</span>` : ""}</td>` +
+      `<td class="n"><span class="bar" style="width:${(w * 120).toFixed(0)}px"></span>${pct(w)}</td>`;
+    tb.appendChild(tr);
+  });
+}
+$("rule").oninput = drawAlloc; $("k").oninput = drawAlloc; drawAlloc();
+
+/* ---------- does the work cause promotion? ---------- */
+let WORLD = "visibility";
+const WDESC = { visibility:"The work puts employees in front of the leaders who decide promotions. Output does not change.", augmentation:"The work raises what employees produce, and the firm rewards output. Visibility does not change." };
+$("worldDesc").textContent = WDESC.visibility;
+seg("world", v => { WORLD = v; $("worldDesc").textContent = WDESC[v]; drawCause(); });
+let T = null; const later = f => { clearTimeout(T); T = setTimeout(f, 120); };
+$("b").oninput = () => { $("bV").textContent = pts(+$("b").value); later(drawCause); };
+$("bV").textContent = pts(+$("b").value);
+const row = (lab, what, s, cls) => `<tr class="${cls || ""}"><td>${lab}</td><td>${what}</td><td class="n">${s ? pts(s.mean) : ""}</td><td class="n spread">${s ? `${pts(s.lo)} to ${pts(s.hi)}` : ""}</td></tr>`;
+function drawCause() {
+  const o = { b: +$("b").value, world: WORLD, k: 60 };
+  const obs = run("obs", o, REPS, 11), pil = run("pilot", o, REPS, 12);
+  $("causeTbl").querySelector("tbody").innerHTML =
+    row("1. Naive comparison", "Promotion rates of those who got the work against those who did not", obs.naive) +
+    row("2. Holding function and rating fixed", "The same comparison within groups and at the same prior rating", obs.controls) +
+    row("3. Adding the high-potential list", "As in 2, also holding fixed whether the firm had flagged the employee", obs.withH) +
+    row("4. Pilot lottery", "Among volunteers, those drawn against those not drawn", pil.lottery) +
+    `<tr class="truth"><td>Simulated truth</td><td>The effect you set</td><td class="n">${pts(o.b)}</td><td></td></tr>`;
+  $("checkTbl").querySelector("tbody").innerHTML =
+    `<tr><td>Output in the pilot</td><td>Change in measured output (in standard deviations) for those drawn</td><td class="n">${pil.output.mean.toFixed(2)}</td><td class="n spread">${pil.output.lo.toFixed(2)} to ${pil.output.hi.toFixed(2)}</td></tr>` +
+    row("Pilot, employees who stayed", "The lottery comparison among those still at the firm two years later", pil.stayers);
+  $("checkRead").textContent = WORLD === "visibility"
+    ? "Output does not move under visibility, so a promotion gain with no output gain points to visibility. Restricting to employees who stayed pulls the estimate down: the work and ability both keep employees at the firm, so among those who stayed, employees who got the work are less able on average. Who stays is a collider."
+    : "Output rises under augmentation, so a promotion gain that arrives with an output gain points to augmentation. Restricting to employees who stayed pulls the estimate down: the work and ability both keep employees at the firm, so among those who stayed, employees who got the work are less able on average. Who stays is a collider.";
+  $("causeRead").innerHTML = `The firm gave the work to employees it already expected to rise, so the naive comparison credits the work with promotions those employees would have earned anyway. Holding function and rating fixed removes part of that. The high-potential list removes most of the rest, because it records the firm's own forecast; the rating is a noisy stand-in for ability, so a small gap remains. The lottery needs neither: the draw, not the firm, decides who gets the work.`;
+}
+
+/* ---------- roll it out ---------- */
+let ORDER = "random";
+seg("order", v => { ORDER = v; drawRoll(); });
+$("bar").oninput = () => { $("barV").textContent = pts(+$("bar").value); later(drawRoll); };
+$("barV").textContent = pts(+$("bar").value);
+function drawRoll() {
+  const o = { b: +$("b").value, world: WORLD, k: 60, order: ORDER, bar: +$("bar").value };
+  const ro = run("roll", o, REPS, 13);
+  $("rollTbl").querySelector("tbody").innerHTML =
+    row("This year only", "Promotion this year, first wave against second wave", ro.year1) +
+    row("Change from last year", "Each wave's change from last year, first wave against second wave", ro.change) +
+    `<tr class="truth"><td>Simulated truth</td><td>The effect you set</td><td class="n">${pts(o.b)}</td><td></td></tr>`;
+  $("rollRead").textContent = ORDER === "random"
+    ? "With a random first wave, both comparisons land near the truth. The waves differ only by chance."
+    : "With engineering first, the first wave was already more likely to be promoted, so this year's comparison overstates the effect. Comparing each wave's change from last year removes differences that were there before the rollout, as long as the two waves would otherwise have moved in parallel.";
+  const g = gate(o, 600, 14);
+  $("gateTbl").querySelector("tbody").innerHTML =
+    `<tr><td>Simulated firms whose pilot clears the bar</td><td class="n">${pct(g.share)}</td></tr>` +
+    `<tr><td>Average pilot estimate, all firms</td><td class="n">${pts(g.pilotAll)}</td></tr>` +
+    `<tr><td>Average pilot estimate, firms that roll out</td><td class="n">${Number.isFinite(g.pilotPassed) ? pts(g.pilotPassed) : "none"}</td></tr>` +
+    `<tr><td>Average rollout estimate, firms that roll out</td><td class="n">${Number.isFinite(g.rolloutPassed) ? pts(g.rolloutPassed) : "none"}</td></tr>` +
+    `<tr class="truth"><td>Simulated truth</td><td class="n">${pts(o.b)}</td></tr>`;
+  $("gateRead").textContent = "A pilot of about 160 volunteers gives a noisy estimate. The firms that roll out are disproportionately those whose pilot drew high by chance, so their pilots overstate the effect and the rollout looks disappointing beside them. The rollout estimate is the better guide to the truth.";
+}
+
+/* ---------- run it forward (the imprint) ---------- */
+function drawImprint() {
+  const prem = +$("p1").value / 10, gap = +$("p2").value / 100, proto = +$("p3").value / 100;
+  $("p1v").textContent = prem.toFixed(1) + "×"; $("p2v").textContent = (gap * 100).toFixed(0) + "%"; $("p3v").textContent = proto.toFixed(2);
+  const k = +$("k").value, s = benchStats($("rule").value, k), funded = s.funded;
+  const N = FIRM.n, start = FIRM.women / N;
+  let compW = FIRM.women, inflShare = s.women;
+  const tb = $("impTbl").querySelector("tbody"); tb.innerHTML = "";
+  for (let y = 0; y <= 5; y++) {
+    const comp = compW / N;
+    const tr = document.createElement("tr");
+    const cmp = y === 0 ? "start" : Math.abs(comp - start) < 0.0005 ? "unchanged" : comp > start ? "above" : "below";
+    tr.innerHTML = `<td>Year ${y}</td><td class="n">${pct(inflShare)}</td><td class="n"><span class="bar ${comp < start ? "alt" : ""}" style="width:${(comp * 220).toFixed(0)}px"></span>${pct(comp)}</td><td class="spread">${cmp}</td>`;
+    tb.appendChild(tr);
+    const unfN = N - funded, unfW = compW - inflShare * funded;
+    const leave = unfN * (0.12 + gap), leaveW = leave * (unfW / unfN);
+    const hireShare = (compW / N) * (1 - proto) + inflShare * proto;
+    compW += leave * hireShare - leaveW;
+    inflShare = Math.max(0, Math.min(1, inflShare + (hireShare - inflShare) * (0.10 / prem)));
+  }
+}
+["p1", "p2", "p3"].forEach(id => $(id).oninput = drawImprint);
+
+/* ---------- debrief ---------- */
+function drawRecall() {
+  const k = +$("k").value, r = RULES.find(x => x.k === $("rule").value), s = benchStats(r.k, k), w = s.women;
+  $("recall").innerHTML = `<p>You funded <b>${Math.round(s.funded)}</b> people at about <b>${Math.round(HOURS / s.funded)}</b> hours each, chosen by <b>${r.label.toLowerCase()}</b>. Women were <b>${pct(w)}</b> of those funded, against <b>${pct(FIRM.women / FIRM.n)}</b> of the firm.</p>` +
+    `<p>With a true effect of <b>${pts(+$("b").value)}</b> points, the naive comparison in a firm that allocates this way reported about <b>${pts(run("obs", { b: +$("b").value, world: WORLD, k: 60 }, 100, 11).naive.mean)}</b>.</p>`;
+}
+</script>
+</body>
+</html>
