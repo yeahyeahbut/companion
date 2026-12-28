@@ -1048,19 +1048,19 @@ const SECTIONS = [
     fields: [
       { id: "focal_phenomenon", label: "Focal phenomenon",
         prompt: "The empirical regularity the literature has documented — the X–Y relationship your paper engages with, named at the conceptual level (not yet operationalized).",
-        example: "Embedded exchange relationships shape resource allocation in Hollywood film production: prior collaboration ties predict project-level access to financing and creative talent." },
+        example: "Exchange embedded in prior relations goes with better performance. In film: movies whose principals (producers, writers, directors, actors) have worked with the distributor before earn more at the box office." },
       { id: "outcome_y", label: "Outcome of Interest (Y)",
         prompt: "The operational variable in your data that captures the outcome side of the phenomenon. What is measured, at what unit, over what horizon?",
-        example: "Project-level allocation of financing and creative talent to film projects, measured at greenlight." },
+        example: "Logged U.S. box office receipts, measured per film, for films released from 1982 to 2001 (pp. 568, 575)." },
       { id: "predictor_x", label: "Explanatory Construct (X)",
         prompt: "The operational variable in your data that captures the explanatory side of the phenomenon. If a treatment, what is the contrast?",
-        example: "Embeddedness — strength of prior collaboration ties between exchange partners." },
+        example: "Prior ties: the logged count (plus one) of the principals' films over the prior three years that were carried by the same distributor as the current film (p. 573)." },
       { id: "anchor_study", label: "The prior Model 1 reproduces",
         prompt: "The target is the belief your reader walks in holding. Where a single study fixed that belief, cite it by author and year and say why it defines the prior; where the prior is the field's received practice rather than one paper, name the practice.",
-        example: "Uzzi (1996, 1997) on embeddedness and economic action; the canonical embedded-ties result the field has internalized." },
+        example: "Uzzi (1996) on embedded ties and firm performance. The authors also cite Brüderl and Preisendörfer (1998) and Rowley, Behrens and Krackhardt (2000) for the same positive correlation (p. 560)." },
       { id: "headline_result", label: "Headline result you must reproduce (for credibility)",
         prompt: "Sign, magnitude, key conditions — specific enough that 'I replicated it' is verifiable. Establishing this credibility with readers is the precondition for asking them to update.",
-        example: "Embedded exchange partners receive preferential resource allocation, conditional on observable project quality." }
+        example: "A positive, significant coefficient on prior ties when predicting box office receipts. Without controls for the production team, doubling prior ties goes with 53% higher expected receipts (Model 7, p. 578)." }
     ]
   },
   {
@@ -1080,16 +1080,16 @@ const SECTIONS = [
     fields: [
       { id: "preferred_xy", label: "Preferred:  X → Y",
         prompt: "Articulate the mechanism in actor-not-variable terms. Whose decision, under what constraints, produces the outcome?",
-        example: "Producers prefer past collaborators because of asymmetric information about partner reliability; embedded ties solve a coordination problem in creative production." },
+        example: "Distributors overestimate films from teams they have worked with. They approve larger budgets, open those films on more screens and give them better release dates. Those choices raise sales, so the belief appears to confirm itself (pp. 563–566)." },
       { id: "reverse_yx", label: "Reverse:  Y → X",
         prompt: "Under what conditions could expectations of Y drive X? Nuisance to control for, or alternative explanation worth theorizing?",
-        example: "Anticipated project success draws partners into embedded exchange; the same tie reflects expected payoff, not just past collaboration. Treat as an alternative explanation worth modeling, not a nuisance to absorb." },
+        example: "Expected success could drive the tie. Prior partners may bring their projects to the distributor first, so the distributor can pick the most promising ones. The authors treat this as the primary alternative hypothesis, not a nuisance (p. 570)." },
       { id: "reciprocal_xy", label: "Reciprocal:  X ↔ Y",
         prompt: "Plausible? In what regime? Bounding exercise, dynamic specification, or theorize as a feature?",
-        example: "Yes, in the steady state: success reinforces embeddedness, embeddedness routes future success. Address with a dynamic panel and a structural cross-equation restriction." },
+        example: "Plausible, and the authors theorize it: films with prior partners do sell more before the distributor's own effort is counted, so distributors see what they expected and keep favoring those partners (pp. 584–585)." },
       { id: "omitted_z", label: "Omitted:  Z → Y, Z ↔ X",
         prompt: "Name Z. If you cannot, the threat is too vague to address.",
-        example: "Unobserved partner quality / reputation. Address via Cinelli–Hazlett benchmarking against observed quality covariates and a fixed-effects design that absorbs time-invariant reputation." }
+        example: "Z is the production team itself. Experienced teams with strong records may both return to the same distributor and sell more tickets. The authors control for team size, experience and past box office performance (pp. 573–574)." }
     ]
   },
   {
@@ -1101,33 +1101,33 @@ const SECTIONS = [
     fields: [
       { id: "support_above", label: "M1 · preferred — support from above",
         prompt: "What accepted body of work is M1 a special case of? Your own mechanism is not the higher-level theory that supports it: name the roof it stands under, so a reader who has not yet granted your contribution can still grant its premise.",
-        example: "Embeddedness is a special case of the social embeddedness of economic action (Granovetter): ongoing relationships solve information problems. The project-level prediction specializes that account to producer–distributor exchange." },
+        example: "The self-confirming dynamic the authors take from Merton (1948): people act on a belief and so produce the outcome they expected. Research on affect and confirmation bias supplies the reason distributors would overrate prior partners (pp. 561–564)." },
       { id: "support_below", label: "M1 · preferred — signature (support from below)",
         prompt: "If M1 were the story running, what would it leave in the data? Derive the signature in one step from what the process spends. Prefer the signature that is the shortest move from the mechanism — each step of interpretive distance is a step a skeptic can refuse to take.",
-        example: "The process spends information: ties solve uncertainty. So the embeddedness effect should be largest for novel, uncertain projects and near zero for routine ones." },
+        example: "Two traces. Prior ties should predict larger budgets, more opening screens and better release dates. Once those choices are accounted for, the positive association between ties and box office should disappear or turn negative (p. 561)." },
       { id: "support_lateral", label: "M1 · preferred — lateral",
         prompt: "Which of M1's signatures a rival forbids. An observation one story predicts and another rules out is the sharpest discriminator; a signature every story predicts equally does not move anyone.",
-        example: "A status-matching account predicts ties between high-status partners regardless of project uncertainty. The uncertainty gradient is predicted by embeddedness and forbidden by status matching — that is the discriminating observation." },
+        example: "The sign on prior ties after accounting for the distributor's choices. If private information improves selection, the coefficient should be positive, or at least not negative. A negative coefficient fits biased allocation and not better selection (p. 578)." },
 
       { id: "m2_above", label: "M2 · rival — support from above",
         prompt: "Same question, asked of the rival, and asked in good faith: what accepted account is M2 a special case of? A rival with no roof is a rival you have weakened.",
-        example: "Anticipation is a special case of forward-looking matching: partners sort toward projects whose payoff they expect, so the tie reflects expected quality rather than relational history." },
+        example: "The search benefit of embedded exchange: social relations carry private information about quality that a buyer cannot otherwise observe (Granovetter 1985; Akerlof 1970; pp. 560–562)." },
       { id: "m2_below", label: "M2 · rival — signature (support from below)",
         prompt: "If M2 were the story running, what would the data show? Derive it from what M2's process spends, not from what would be convenient for you.",
-        example: "The process spends expectations: ties follow anticipated success. So embedded ties should form after observable quality signals and should predict allocation even where information problems are mild." },
+        example: "If distributors know more about prior partners' films, giving those films extra resources is rational. The films should still do at least as well as others once budgets, screens and dates are accounted for (p. 578)." },
       { id: "m2_lateral", label: "M2 · rival — lateral",
         prompt: "What does M2 predict that M1 forbids? State it in the form its strongest proponent would accept.",
-        example: "M2 predicts the tie–allocation association survives conditioning on project uncertainty; M1 says it should collapse there. The two make opposite predictions on the same coefficient." },
+        example: "Better selection forbids a negative coefficient on ties after the distributor's choices are accounted for. It also allows more resources to flow to prior partners, so the allocation pattern alone cannot separate M2 from M1." },
 
       { id: "m3_above", label: "M3 · rival — support from above",
         prompt: "And of the third story: what accepted account is it a special case of?",
-        example: "Unobserved partner reputation is a special case of sorting: valuable people are matched to valuable opportunities, and the same reputation drives both the tie and the allocation." },
+        example: "Inferred: sorting on ability. Able, experienced teams sell more tickets whoever distributes their films, and they are also the teams distributors go back to." },
       { id: "m3_below", label: "M3 · rival — signature (support from below)",
         prompt: "If M3 were the story running, what would the data show?",
-        example: "The process runs on reputation: hold reputation fixed and the embeddedness coefficient should shrink toward zero, whatever the level of project uncertainty." },
+        example: "Inferred: the coefficient on ties should fall to zero once team size, experience and past performance are controlled, before anything about the distributor's choices enters the model." },
       { id: "m3_lateral", label: "M3 · rival — lateral",
         prompt: "What does M3 predict that the other two forbid — or what do they predict that M3 rules out?",
-        example: "M3 predicts uniform attenuation once reputation is benchmarked; M1 predicts attenuation concentrated in low-uncertainty projects. The pattern of attenuation, not its presence, separates them." }
+        example: "Inferred: M3 leaves no role for ties once teams are comparable. In the article, ties still predict budgets, opening screens and release dates with those controls included (Models 2, 4 and 6, Table 3)." }
     ]
   },
   {
@@ -1143,21 +1143,21 @@ const SECTIONS = [
     nav: "Endogeneity-as-mechanism",
     title: "When endogeneity is the mechanism",
     eyebrow: "Section 6 of 8  (optional)",
-    lede: "Two stances toward endogeneity, two design responses. If the endogenous process is an <strong>empirical nuisance</strong>, you need exogenous variation in your explanatory measure — an instrument, a quasi-experiment, a sharp design that breaks the suspect channel. If the endogenous process is a <strong>viable theoretical mechanism</strong>, you need an empirical test of it — model the process, derive its distinct predictions, and adjudicate. Sorenson &amp; Waguespack (<a href=\"https://journals.sagepub.com/doi/10.2189/asqu.51.4.560\" target=\"_blank\" rel=\"noopener\">2006, <em>ASQ</em></a>) take the second stance: distributors actively allocate more resources (release timing, marketing, opening screens) to films with prior-tied principals. The apparent embedded-exchange benefit is partly self-confirming. The endogeneity is the contribution, not a threat.",
+    lede: "Two stances toward endogeneity, two design responses. If the endogenous process is an <strong>empirical nuisance</strong>, you need exogenous variation in your explanatory measure — an instrument, a quasi-experiment, a sharp design that breaks the suspect channel. If the endogenous process is a <strong>viable theoretical mechanism</strong>, you need an empirical test of it — model the process, derive its distinct predictions, and adjudicate. Sorenson &amp; Waguespack (<a href=\"https://journals.sagepub.com/doi/10.2189/asqu.51.4.560\" target=\"_blank\" rel=\"noopener\">2006, <em>ASQ</em></a>) take the second stance: distributors actively allocate more resources (release timing, marketing, opening screens) to films with prior-tied principals. The apparent embedded-exchange benefit is self-confirming: once those choices are accounted for, films with deeper prior ties sell less. The endogeneity is the contribution, not a threat.",
     optional: true,
     fields: [
       { id: "endog_process", label: "Endogenous process worth theorizing",
         prompt: "Which alternative explanation (Y→X, X↔Y, Z→Y) is plausible enough that estimating it would inform readers?",
-        example: "Distributors actively allocate resources — release timing, marketing budgets, opening screens — to films with prior-tied principals. The allocation channel partially produces the apparent embeddedness-performance correlation." },
+        example: "The distributor's own choices. Budgets, opening screens and release dates respond to prior ties and also raise box office receipts, so leaving them out credits their effect to the relationship." },
       { id: "empirical_handle", label: "Evidence handle (the variation, contrast, or decomposition that lets you separate the two accounts)",
         prompt: "What variation lets you separate the endogenous process from the preferred one?",
-        example: "Decompose the headline coefficient: estimate embeddedness on performance with and without controls for distributor allocation decisions. If the coefficient changes substantially when allocation is held constant, the allocation channel is doing meaningful work." },
+        example: "Film data show both the resources and the result for the same film. First estimate whether ties predict budgets, screens and dates (Table 3). Then estimate box office with and without those choices, instrumenting for them (Tables 4 and 5)." },
       { id: "inference_holds", label: "Inference if it holds",
         prompt: "How does treating it as a mechanism (rather than a nuisance) change what readers should believe?",
-        example: "Embeddedness is not just a relational lubricant; it is also a forecasting heuristic. The two roles produce overlapping but distinguishable predictions." },
+        example: "The performance advantage of embedded exchange can be produced by one party's behavior and at that party's expense. A positive correlation between ties and performance is then not evidence that both sides benefit (pp. 561, 583)." },
       { id: "inference_fails", label: "Inference if it fails",
         prompt: "Does failure strengthen the preferred mechanism (lateral support) or open a new question?",
-        example: "Failure to find the expectations channel rules out a leading alternative and provides lateral support for the pure relational-history account." }
+        example: "If ties still predicted higher receipts after the distributor's choices were accounted for, the search benefit would remain the better explanation, and the extra resources could be read as rational." }
     ]
   },
   {
@@ -1169,16 +1169,16 @@ const SECTIONS = [
     fields: [
       { id: "breakdown_specs", label: "Two specifications under which your effect should attenuate or break down",
         prompt: "State them now. If they don't behave that way, that's information.",
-        example: "(1) In commodity-style productions where project uncertainty is low, the embedded-ties effect should attenuate. (2) When projects involve regulatory constraints that mandate competitive bidding, the effect should disappear." },
+        example: "The authors' two scope conditions (p. 563) say where to look. (1) Where the value of the goods is certain, neither side would pay a premium to a known partner. (2) Where neither party can unilaterally influence the other's success, the dynamic could not be observed. The authors state these conditions but do not test them." },
       { id: "aux_predictions", label: "Two auxiliary-prediction tests",
         prompt: "Empirical tests of the mechanism, not of the headline result (Elster's support-from-below).",
-        example: "(1) Effect strengthens with project novelty. (2) Effect is mediated by a measurable trust proxy (e.g., partner-rated reliability)." },
+        example: "(1) Prior ties predict resources: with team controls, doubling ties goes with an 11.8% larger budget and 17.6% more opening screens (p. 577). (2) If those resources are overallocated, they should pay off less: films with deeper ties gain less from additional opening screens (unreported models, p. 584)." },
       { id: "sensitivity_analysis", label: "Sensitivity analysis tied to a named identifying assumption",
         prompt: "Cinelli–Hazlett for selection-on-observables; Rambachan–Roth or pre-trend examination for DiD; first-stage F and exclusion-restriction sensitivity for IV.",
-        example: "Cinelli–Hazlett benchmark: confounders would need to explain ~12% of both treatment and outcome residual variance to overturn the result; that exceeds the explanatory power of all observed quality covariates combined." },
+        example: "The named assumption is that the instruments affect receipts only through screens and timing. The authors report that they cannot reject a direct effect of the distributor's lagged release timing (p. 574). They also drop films with prior producer–distributor ties, to set aside in-house productions, development deals and sequels, and the coefficient stays negative (–.316; Model 13, p. 581)." },
       { id: "ols_iv_direction", label: "Expected direction of OLS bias",
         prompt: "If reporting OLS alongside an IV, state the expected direction of OLS bias before looking at the comparison (per Wolfolds & Siegel).",
-        example: "Affirmative bias expected — managers select into embedded ties on partner quality, so OLS overstates the embeddedness coefficient. IV should yield a smaller estimate." }
+        example: "Upward, for the coefficient on ties. Screens and timing raise receipts and go with prior ties, so a model that omits them overstates what the relationship contributes. The estimate moves from .283 to –.431 once they enter (Models 8 and 9)." }
     ]
   },
   {
@@ -1190,19 +1190,19 @@ const SECTIONS = [
     fields: [
       { id: "q1", label: "1. Whose prior am I affirming in Model 1?",
         prompt: "Is the replication target precise enough to be falsified?",
-        example: "The Uzzi (1997) embeddedness-on-allocation finding, operationalized as the elasticity of resource allocation to past-collaboration count. Falsifiable: the point estimate must lie within 25% of Uzzi's." },
+        example: "Readers of Uzzi (1996) and related studies, who expect embedded exchange to improve performance. The target can fail: the coefficient on prior ties must be positive and significant in a film-level model of box office receipts." },
       { id: "q2", label: "2. What single inference does Model 2 license that Model 1 does not?",
         prompt: "One sentence.",
-        example: "That the embeddedness coefficient is a mixture of relational-history and expected-quality components, not a pure relational effect." },
+        example: "That differences in team size, experience and past performance explain part of the association between ties and receipts, but not all of it." },
       { id: "q3", label: "3. How does Model 3 reconcile the two?",
         prompt: "One sentence, and name the form: a boundary (the prior holds in one regime, yours in another) or a bias (the design isolates the surviving mechanism). Without becoming an empirical fishing expedition.",
-        example: "By interacting embeddedness with project uncertainty: the relational-history component dominates in low-uncertainty projects; the expectations component dominates in high-uncertainty ones." },
+        example: "As a bias: the positive association arises because distributors give more resources to films from prior partners, and once those choices are accounted for, deeper ties go with lower receipts." },
       { id: "q4", label: "4. Which alternative am I trying to \"rule in\"? Which am I trying to \"rule out\"? On what basis?",
         prompt: "One sentence.",
-        example: "Reverse causation (expectations → embeddedness) is treated as theory; pure status-driven matching is ruled out because it fails the lateral test in Section 4." },
+        example: "Rule in the distributor's own allocation, because it can produce the advantage; rule out better selection, because it cannot explain a negative coefficient on ties once allocation is accounted for. Enforcement plays a minor role here because both sides are paid a percentage of gross receipts (p. 570, note 5)." },
       { id: "q5", label: "5. What result, if I observed it, would force me to abandon the preferred mechanism?",
         prompt: "One sentence. If you cannot answer this, the mechanism is not yet falsifiable.",
-        example: "If the embeddedness coefficient survives controlling for partner-by-partner expected quality (and remains the same magnitude), the relational-history mechanism is not doing the work I claim." }
+        example: "A coefficient on prior ties that stays positive after budgets, opening screens and release dates are accounted for." }
     ]
   },
   {
@@ -1393,7 +1393,7 @@ function renderIntro() {
       <h3>How to use this template</h3>
       <p>You will move through eight sections. Each prompts you to articulate one part of the design. Sections you cannot answer honestly at the design stage are the ones most worth working on.</p>
       <p>The sections build the two artifacts the book asks for at this stage: the <strong>Elster diagram</strong> and its design brief (Chapter 3), and the <strong>three-model table</strong> — replicate, diverge, reconcile (Chapter 4). The book carries the argument; this tool makes you write it down.</p>
-      <p>Each section has a <strong>Show example</strong> toggle. The exemplar is Sorenson &amp; Waguespack's (<a href="https://journals.sagepub.com/doi/10.2189/asqu.51.4.560" target="_blank" rel="noopener">2006, <em>ASQ</em></a>) treatment of distributor–producer relationships in Hollywood film production — a reference case for treating endogeneity as theoretical, not nuisance.</p>
+      <p>Each section has a <strong>Show example</strong> toggle. The exemplar is Sorenson &amp; Waguespack's (<a href="https://journals.sagepub.com/doi/10.2189/asqu.51.4.560" target="_blank" rel="noopener">2006, <em>ASQ</em></a>) treatment of distributor–producer relationships in Hollywood film production — a reference case for treating endogeneity as theoretical, not nuisance. Page numbers refer to the article. Answers marked <em>Inferred</em> are a reading of the article, not a statement by its authors.</p>
       <p>Your responses are <strong>saved to this browser automatically</strong>. When you are done, export to Markdown or print as PDF.</p>
     </div>
 
@@ -1655,21 +1655,21 @@ function renderThreeModel(s) {
   const exOn = examplesShown[s.id] ? "on" : "";
   const fields = [
     { id: "m1_spec", label: "Specification", prompt: "Sample, controls, and estimator that match the prior as closely as your data allow.",
-      example: "Same panel and outcome construct as Uzzi (1997); cross-sectional OLS with industry and year fixed effects." },
+      example: "OLS on 5,065 films: logged box office receipts on logged prior ties, with rating, U.S. production, and distributor, genre and year fixed effects (Model 7, Table 4)." },
     { id: "m1_inf", label: "Inference licensed", prompt: "What does this model permit you to claim?",
-      example: "The established embedded-ties result holds in this sample at comparable magnitude." }
+      example: "The field's result holds here: films with deeper prior ties to the distributor sell more. The coefficient on ties is .612." }
   ];
   const fields2 = [
     { id: "m2_spec", label: "Specification", prompt: "What does received practice already control for that Model 1 left out? Model 2 is the reader's best honest attempt — the estimate the field would produce with the controls it already trusts — so the number that moves cannot be dismissed as sloppiness. Save the identification strategy for Model 3.",
-      example: "Decompose embeddedness into relational-history and expected-quality components using a two-stage approach with project uncertainty as moderator." },
+      example: "Add what a careful reader would ask for: the number of principals, their average experience, and their observable past performance (Model 8, Table 4)." },
     { id: "m2_inf", label: "Inference licensed", prompt: "What new inference does this model enable?",
-      example: "The headline embeddedness effect is a mixture; its weight depends on project uncertainty in a theoretically predicted way." }
+      example: "The coefficient on ties falls from .612 to .283 but stays positive and significant. Differences between production teams account for a little more than half of the association, not all of it (p. 578)." }
   ];
   const fields3 = [
     { id: "m3_spec", label: "Specification", prompt: "The reconciliation takes one of two forms. A boundary: an interaction or partition under which the prior holds in one regime and your result in the other. Or a bias: a design-based estimate that isolates the surviving mechanism. Say which, and say it before you estimate.",
-      example: "Stratified by project uncertainty: low-uncertainty subsample reproduces Uzzi; high-uncertainty subsample reveals the expectations channel." },
+      example: "A bias. Bring in what the distributor does after the exchange: opening screens and release timing. Because distributors choose both, instrument them with the total number of available screens and the timing of the distributor's last release in the same genre (2SLS; Model 9, Table 4)." },
     { id: "m3_inf", label: "Inference licensed", prompt: "How do the two findings coexist?",
-      example: "The two mechanisms operate in different regimes; the prior holds where information problems are mild, the novel result where they bind." }
+      example: "The coefficient on ties turns negative (–.431): doubling prior ties goes with 25.9% lower expected receipts. The two findings coexist because distributors give these films more marketing and better dates, and the authors conclude that this produces the advantage in the first two models (p. 579)." }
   ];
 
   return `
