@@ -1054,42 +1054,42 @@ const SECTIONS = [
       { id: "focal_phenomenon", label: "Focal phenomenon",
         prompt: "What real-world process or pattern are you trying to explain?",
         example: {
-          q: "Why women earn less than men with equivalent observable credentials in the same occupations.",
-          p: "How a single executive's flight from the country was triggered in the 48 hours preceding the coup.",
-          c: "Why some post-colonial states consolidated democratic institutions and others reverted to authoritarianism.",
-          i: "How welfare caseworkers reconcile bureaucratic rule-application with discretionary judgment in the service encounter."
+          q: "Exchange embedded in prior relations goes with better performance. In film: movies whose principals (producers, writers, directors, actors) have worked with the distributor before earn more at the box office.",
+          p: "Why a head of government fled the country two days before a coup.",
+          c: "Why some states kept democratic institutions after authoritarian rule ended and others did not.",
+          i: "How welfare caseworkers handle the space between written rules and their own judgment."
         } },
       { id: "outcome_y", label: "Phenomenon or outcome of interest",
         prompt: "Operational definition. What, exactly, are you accounting for? At what unit, over what horizon?",
         example: {
-          q: "Hourly wage residual after controlling for education, experience, hours, and occupation.",
-          p: "The decision to evacuate, narrowed to a 48-hour window with documentary and interview evidence.",
-          c: "Regime outcome circa 2000, coded across the 31 cases that experienced a post-1960 transition.",
-          i: "The interactional accomplishment of legitimacy in the caseworker–client encounter."
+          q: "Logged U.S. box office receipts, measured per film, for films released from 1982 to 2001 (pp. 568, 575).",
+          p: "The decision to leave, located within a 48-hour window. The unit is one decision in one case.",
+          c: "Whether elected government was still in place 20 years after the transition. The unit is the country.",
+          i: "What caseworkers say and do when they explain a decision to a client. The unit is one meeting."
         } },
       { id: "predictor_x", label: "Construct or condition the prior account proposes",
         prompt: "What does the prior account treat as the explanation? Name it in actor-not-variable terms wherever possible.",
         example: {
-          q: "Worker gender, treated as the focal predictor in human-capital wage models.",
-          p: "External-actor pressure on the executive — the prior account's primary causal driver.",
-          c: "Strength of pre-transition civil society — the prior account's positive predictor of consolidation.",
-          i: "Bureaucratic role-script — the construct prior work treats as the binding constraint on caseworker behavior."
+          q: "Prior ties: the logged count (plus one) of the principals' films over the prior three years that were carried by the same distributor as the current film (p. 573).",
+          p: "Outside governments pressing the leader to go: the explanation most accounts of the episode give.",
+          c: "National income at the time of transition: the explanation the prior account gives.",
+          i: "Written rules: in the prior account, caseworkers apply the procedure and the decision follows."
         } },
       { id: "anchor_study", label: "The prior Move 1 reproduces",
         prompt: "Cite by author and year. Why does this study define the prior the field holds?",
         example: {
-          q: "Blau & Kahn (2017) on the gender wage gap; the canonical decomposition the field has internalized.",
-          p: "Westad (2005) on superpower intervention as the primary driver of Cold War regime change.",
-          c: "Linz & Stepan (1996) on civil society as a precondition for democratic consolidation.",
-          i: "Lipsky (1980) on street-level bureaucracy and the discretion–constraint tension."
+          q: "Uzzi (1996) on embedded ties and firm performance. The authors also cite Brüderl and Preisendörfer (1998) and Rowley, Behrens and Krackhardt (2000) for the same positive correlation (p. 560).",
+          p: "The standard history of the episode, which credits outside pressure. In your own project, name the work, author and year.",
+          c: "A comparative study that credits national income. In your own project, name the work, author and year.",
+          i: "An account of the office as a place where rules decide. In your own project, name the work, author and year."
         } },
       { id: "headline_result", label: "Pattern your readers must recognize",
         prompt: "The substantive shape of the prior finding — magnitude, direction, scope conditions, or the qualitative pattern as a reader of that work would describe it. Establishing that you can reproduce this is the credibility deposit; without it, the divergence does not land.",
         example: {
-          q: "Women earn 15–20% less than men with equivalent observable credentials, with the gap widest in occupations with long-hours demands.",
-          p: "External pressure precedes major regime decisions in the canonical cases by days or weeks; the temporal sequence is the trace.",
-          c: "Strong pre-transition civil society correlates with subsequent democratic consolidation across the canonical sample.",
-          i: "Caseworkers describe their work as rule-bound, and observed encounters appear to confirm the primacy of the role-script."
+          q: "A positive, significant coefficient on prior ties when predicting box office receipts. Without controls for the production team, doubling prior ties goes with 53% higher expected receipts (Model 7, p. 578).",
+          p: "Outside pressure came first and the decision followed. That sequence is the pattern readers would recognize.",
+          c: "Richer states kept democratic institutions more often than poorer ones.",
+          i: "Caseworkers say that the rules decide. Readers of the prior account would recognize that description."
         } }
     ]
   },
@@ -1111,34 +1111,34 @@ const SECTIONS = [
       { id: "preferred_xy", label: "Preferred:  X → Y",
         prompt: "Articulate the mechanism in actor-not-variable terms. Whose decision, under what constraints, produces the outcome?",
         example: {
-          q: "Employers underweight women's productivity signals at hire and promotion, generating a wage residual that compounds over the career.",
-          p: "External pressure binds the executive's options; flight follows when the pressure crosses a threshold the actor recognizes as terminal.",
-          c: "Civil-society density supplies the coalitional infrastructure that sustains democratic bargaining through transition stress.",
-          i: "Caseworkers improvise within the role-script, treating discretion as a resource for legitimating decisions to clients."
+          q: "Distributors overestimate films from teams they have worked with. They approve larger budgets, open those films on more screens and give them better release dates. Those choices raise sales, so the belief appears to confirm itself (pp. 563–566).",
+          p: "The leader discounts outside threats until another government makes one that would be costly to abandon, then decides to leave.",
+          c: "Members of unions, churches and clubs already know how to organize, so they can defend elected government when it is threatened.",
+          i: "When a client objects, the caseworker picks a rule that makes the decision look fair and cites it."
         } },
       { id: "reverse_yx", label: "Reverse:  Y → X",
         prompt: "Could the outcome drive what the prior account treats as the cause? Nuisance to handle by design, or alternative worth theorizing?",
         example: {
-          q: "Anticipated wage trajectories shape pre-market human-capital choices; the same wage gap reflects investment differences, not employer behavior.",
-          p: "The executive's prior decisions may have invited the external pressure; the timeline must distinguish initiating from reactive moves.",
-          c: "Anticipated transition success may have catalyzed civil-society formation; pre-transition density is partly endogenous to expected outcomes.",
-          i: "Client characteristics shape the role-script the caseworker invokes; structure adapts to the encounter rather than constraining it."
+          q: "Expected success could drive the tie. Prior partners may bring their projects to the distributor first, so the distributor can pick the most promising ones. The authors treat this as the primary alternative hypothesis, not a nuisance (p. 570).",
+          p: "The leader's private plan to leave may have invited the pressure. The timeline has to show which came first.",
+          c: "People may form associations because they expect democracy to last. The associations must predate that expectation.",
+          i: "Clients who object may prompt a different kind of meeting from the start, so the objection shapes how rules are used."
         } },
       { id: "reciprocal_xy", label: "Reciprocal:  X ↔ Y",
         prompt: "Plausible? In what regime? Bound the dynamic, or theorize it as a feature of the process.",
         example: {
-          q: "Wage gaps and human-capital choices co-evolve: each cohort's gap shapes the next cohort's investments, which shape its gap.",
-          p: "Pressure and resistance escalate jointly across the 48 hours; the trace must specify which beat triggers which.",
-          c: "Civil society and regime quality reinforce each other across decades; cross-sectional snapshots conceal the dynamic.",
-          i: "Role-script and improvisation co-produce one another in repeated encounters; structure is sedimented practice."
+          q: "Plausible, and the authors theorize it: films with prior partners do sell more before the distributor's own effort is counted, so distributors see what they expected and keep favoring those partners (pp. 584–585).",
+          p: "Pressure and defiance may have escalated together over the 48 hours. The timeline has to show who moved first at each step.",
+          c: "Associations and democratic institutions may strengthen each other over decades. A single snapshot would hide this.",
+          i: "Each meeting may teach caseworkers which rules persuade clients, and that in turn shapes the next meeting."
         } },
       { id: "omitted_z", label: "Omitted:  Z → Y, Z ↔ X",
         prompt: "Name Z. If you cannot, the threat is too vague to address.",
         example: {
-          q: "Unobserved job preferences correlated with both gender and wages; address via within-firm or within-task designs.",
-          p: "A third actor, absent from the documentary record, may have communicated with both the executive and the external party.",
-          c: "Colonial-era institutional inheritance may shape both civil society and regime trajectory; address via case selection on shared inheritance.",
-          i: "Organizational reform underway during fieldwork may shape both observed scripts and observed improvisation."
+          q: "Z is the production team itself. Experienced teams with strong records may both return to the same distributor and sell more tickets. The authors control for team size, experience and past box office performance (pp. 573–574).",
+          p: "Z is the army's loyalty. If it collapsed, that could have prompted both the outside pressure and the flight.",
+          c: "Z is colonial history, which may shape both associations and later institutions. Pair countries that share it.",
+          i: "Z is a new supervisor who arrived during fieldwork. That could change both the rules cited and the clients' reactions."
         } }
     ]
   },
@@ -1152,76 +1152,76 @@ const SECTIONS = [
       { id: "support_above", label: "M1 · preferred — support from above",
         prompt: "What accepted body of work is M1 a special case of? Your own account is not the higher-level theory that supports it: name the roof it stands under, so a reader who has not yet granted your contribution can still grant its premise.",
         example: {
-          q: "The wage-gap argument is a specific case of statistical-discrimination theory: noisy productivity signals plus group-level priors produce systematic mispricing.",
-          p: "The flight-decision account is a specific case of audience-cost theory: leaders update on signals that commit other actors to costly punishment.",
-          c: "The civil-society argument is a specific case of the social-capital account of collective action.",
-          i: "The discretion-improvisation reading is a specific case of practice theory: rules are resources that practitioners deploy to accomplish situated work."
+          q: "The self-confirming dynamic the authors take from Merton (1948): people act on a belief and so produce the outcome they expected. Research on affect and confirmation bias supplies the reason distributors would overrate prior partners (pp. 561–564).",
+          p: "The general idea that a threat changes behavior when the party making it could not easily back down.",
+          c: "The general idea that existing ties make collective action easier.",
+          i: "The general idea that people use rules as resources when they account for what they do."
         } },
       { id: "support_below", label: "M1 · preferred — signature (support from below)",
         prompt: "If M1 were the story running, what would it leave in the evidence? Derive the signature in one step from what the process spends. Prefer the signature that is the shortest move from the account — each step of interpretive distance is a step a skeptic can refuse to take.",
         example: {
-          q: "The process spends information: so the gap should attenuate where productivity is well measured (piece-rate work) and widen where signals are noisy.",
-          p: "The process spends audience commitment: so the executive should reference audience-credible commitments in the trace material — and does, in three documented exchanges.",
-          c: "The process spends associational capacity: so consolidation should be most robust where dense pre-transition associational life predates the transition by a generation.",
-          i: "The process spends legitimacy: so caseworkers should invoke role-scripts more elaborately when client trust is contested — and they do, observably."
+          q: "Two traces. Prior ties should predict larger budgets, more opening screens and better release dates. Once those choices are accounted for, the positive association between ties and box office should disappear or turn negative (p. 561).",
+          p: "The leader's papers should mention specific commitments by other governments, and should mention them before the decision.",
+          c: "Where elected government was threatened, established associations should appear among those who defended it.",
+          i: "Caseworkers should cite more rules, and explain them at greater length, when a client objects."
         } },
       { id: "support_lateral", label: "M1 · preferred — lateral",
         prompt: "Which of M1's signatures a rival forbids. An observation one story predicts and another rules out is the sharpest discriminator; a signature every story predicts equally does not move anyone.",
         example: {
-          q: "A pure preferences account predicts no within-firm gap once preferences are held constant; observed within-firm gaps are predicted by M1 and forbidden by preferences.",
-          p: "A pure domestic-coup account predicts no external referencing; the trace shows extensive external referencing — predicted by M1, forbidden by the domestic account.",
-          c: "A pure development account predicts that wealthier transitions consolidate regardless of civil society; the deviant cases are forbidden by it and predicted by M1.",
-          i: "A pure rule-following account predicts uniform script invocation; the observed variation tracks contested trust — predicted by M1, forbidden by rule-following."
+          q: "The sign on prior ties after accounting for the distributor's choices. If private information improves selection, the coefficient should be positive, or at least not negative. A negative coefficient fits biased allocation and not better selection (p. 578).",
+          p: "An account built only on domestic threat expects no attention to foreign commitments in the leader's papers. The preferred account expects it.",
+          c: "An income account expects no difference between paired countries with equal incomes. The preferred account expects one.",
+          i: "An account in which rules decide expects the same explanation for the same type of case. The preferred account expects it to vary with objections."
         } },
 
       { id: "m2_above", label: "M2 · rival — support from above",
         prompt: "Same question, asked of the rival, and asked in good faith: what accepted account is M2 a special case of? A rival with no roof is a rival you have weakened.",
         example: {
-          q: "The preferences account is a specific case of compensating-differentials theory: workers trade wages for amenities they value differently.",
-          p: "The domestic-coup account is a specific case of selectorate theory: leaders act on the incentives of the coalition that keeps them in power.",
-          c: "The development account is a specific case of modernization theory: material conditions carry institutional durability.",
-          i: "The rule-following account is a specific case of classical bureaucratic theory: procedure, not situated judgment, produces the observed conduct."
+          q: "The search benefit of embedded exchange: social relations carry private information about quality that a buyer cannot otherwise observe (Granovetter 1985; Akerlof 1970; pp. 560–562).",
+          p: "The general idea that leaders act to keep the support of the coalition that holds them in power.",
+          c: "The general idea that economic development helps sustain democracy.",
+          i: "The classical idea of bureaucracy: trained officials apply written procedure."
         } },
       { id: "m2_below", label: "M2 · rival — signature (support from below)",
         prompt: "If M2 were the story running, what would the evidence show? Derive it from what M2's process spends, not from what would be convenient for you.",
         example: {
-          q: "The process spends preferences: so the gap should be flat within occupation-and-hours cells and concentrated between them.",
-          p: "The process spends coalition risk: so the trace should show domestic security referencing and no timing dependence on external signals.",
-          c: "The process spends resources: so consolidation should track income at transition and be indifferent to associational density.",
-          i: "The process spends procedure: so script invocation should be uniform across encounters and track case type, not client trust."
+          q: "If distributors know more about prior partners' films, giving those films extra resources is rational. The films should still do at least as well as others once budgets, screens and dates are accounted for (p. 578).",
+          p: "The papers should dwell on army and cabinet loyalty, and the decision should follow news about them.",
+          c: "Outcomes should follow income at transition and be unrelated to associations once income is similar.",
+          i: "Explanations should follow the type of case and be the same whether or not the client objects."
         } },
       { id: "m2_lateral", label: "M2 · rival — lateral",
         prompt: "What does M2 predict that M1 forbids? State it in the form its strongest proponent would accept.",
         example: {
-          q: "M2 predicts the gap disappears within narrowly defined jobs; M1 predicts it persists where signals stay noisy. Opposite predictions on the same cell.",
-          p: "M2 predicts decision timing tracks domestic threat indicators; M1 predicts it tracks external commitment events. The timing separates them.",
-          c: "M2 predicts the poorest consolidators fail; M1 predicts the thinnest-civil-society consolidators fail. The deviant cases separate them.",
-          i: "M2 predicts variation is explained by case type; M1 predicts it is explained by contested trust. The residual pattern separates them."
+          q: "Better selection forbids a negative coefficient on ties after the distributor's choices are accounted for. It also allows more resources to flow to prior partners, so the allocation pattern alone cannot separate M2 from M1.",
+          p: "The domestic account expects the decision to follow news of defections. The preferred account expects it to follow foreign commitments. The dates separate them.",
+          c: "The income account expects the poorest states to fail. The preferred account expects failure where associations are few. Poor states with many associations separate them.",
+          i: "The rule account expects case type to explain the differences. The preferred account expects the client's objection to explain them."
         } },
 
       { id: "m3_above", label: "M3 · rival — support from above",
         prompt: "And of the third story: what accepted account is it a special case of?",
         example: {
-          q: "Unobserved skill is a specific case of sorting: the able are matched to the better-paying opportunities.",
-          p: "Bureaucratic momentum is a specific case of organizational-routine theory: the decision follows the standing plan.",
-          c: "Elite pact-making is a specific case of the strategic-transitions account: outcomes are set by bargains among elites.",
-          i: "Client self-selection is a specific case of sorting: who arrives at the desk, not what happens at it, produces the pattern."
+          q: "Inferred: sorting on ability. Able, experienced teams sell more tickets whoever distributes their films, and they are also the teams distributors go back to.",
+          p: "The general idea that organizations follow standing plans: the evacuation was already scheduled.",
+          c: "The general idea that bargains among elites set the terms of a transition.",
+          i: "The general idea of sorting: difficult clients are sent to particular caseworkers."
         } },
       { id: "m3_below", label: "M3 · rival — signature (support from below)",
         prompt: "If M3 were the story running, what would the evidence show?",
         example: {
-          q: "The process runs on skill: hold measured skill fixed and the gap should shrink toward zero in every cell.",
-          p: "The process runs on routine: the decision should track the standing plan's calendar rather than any external or domestic signal.",
-          c: "The process runs on elite bargains: consolidation should track pact inclusiveness and be indifferent to both wealth and associations.",
-          i: "The process runs on selection: the pattern should appear at intake and not vary with what the caseworker does."
+          q: "Inferred: the coefficient on ties should fall to zero once team size, experience and past performance are controlled, before anything about the distributor's choices enters the model.",
+          p: "The departure should match the plan's calendar and be unrelated to either foreign or domestic news.",
+          c: "Outcomes should follow how many elite groups joined the settlement, whatever the income or associations.",
+          i: "Differences should be visible in who is assigned to whom, before a meeting begins."
         } },
       { id: "m3_lateral", label: "M3 · rival — lateral",
         prompt: "What does M3 predict that the other two forbid — or what do they predict that M3 rules out?",
         example: {
-          q: "M3 predicts uniform attenuation once skill is held fixed; M1 predicts attenuation concentrated where signals are precise. The pattern of attenuation, not its presence, separates them.",
-          p: "M3 predicts calendar-driven timing; both rivals predict signal-driven timing. The calendar is the discriminator.",
-          c: "M3 predicts pact inclusiveness explains the deviant cases; M1 predicts associational density does. The deviant cases adjudicate.",
-          i: "M3 predicts the pattern is fixed at intake; M1 predicts it is produced in the encounter. Observing the encounter separates them."
+          q: "Inferred: M3 leaves no role for ties once teams are comparable. In the article, ties still predict budgets, opening screens and release dates with those controls included (Models 2, 4 and 6, Table 3).",
+          p: "A standing plan expects timing set by the calendar. Both rivals expect timing set by news.",
+          c: "The elite account expects inclusive settlements to last even where associations are few. The preferred account does not.",
+          i: "Sorting expects the difference to exist before the meeting. The preferred account expects it to arise when the client objects."
         } }
     ]
   },
@@ -1244,34 +1244,34 @@ const SECTIONS = [
       { id: "endog_process", label: "Rival account worth theorizing",
         prompt: "Which alternative explanation (Y→X, X↔Y, Z→Y) is plausible enough that engaging it directly would inform readers more than handling it away?",
         example: {
-          q: "Selection of women into long-hours occupations is endogenous to anticipated penalties; the selection process is the theoretical claim, not a confound.",
-          p: "The case was selected because of its outcome; that selection is a feature of the inference, not a bug — the case is most-likely or least-likely on the rival account.",
-          c: "Cases were selected on the dependent variable to maximize variation on the proposed mechanism; selection is part of the design logic.",
-          i: "The researcher's presence shapes the encounter; reflexivity is treated as constitutive of the field relationship rather than as contamination."
+          q: "The distributor's own choices. Budgets, opening screens and release dates respond to prior ties and also raise box office receipts, so leaving them out credits their effect to the relationship.",
+          p: "The leader's own plan to leave. Treated as a mechanism, it asks when leaders invite the pressure they later cite.",
+          c: "Associations forming because people expect democracy to last. Treated as a mechanism, it asks how expectations create organizations.",
+          i: "The researcher's presence. Treated as part of the setting, it asks how caseworkers explain themselves when someone is watching."
         } },
       { id: "empirical_handle", label: "Evidence handle",
         prompt: "What variation, comparison, or evidence move lets you separate the rival mechanism from your preferred one?",
         example: {
-          q: "Within-firm wage variation, holding job task constant, separates statistical-discrimination from preferences.",
-          p: "The trace identifies a window in which audience signals were absent; outcomes in that window adjudicate audience-cost against domestic-only accounts.",
-          c: "Pairing matched cases differing only on civil-society density yields the contrast that adjudicates against economic development.",
-          i: "Comparison of caseworkers with similar backgrounds but different field tenures separates role-script from accumulated practice."
+          q: "Film data show both the resources and the result for the same film. First estimate whether ties predict budgets, screens and dates (Table 3). Then estimate box office with and without those choices, instrumenting for them (Tables 4 and 5).",
+          p: "Private documents dated before the first outside message. They can show whether a plan already existed.",
+          c: "The founding dates of associations. Those founded long before the transition could not have been a response to it.",
+          i: "The same caseworker with clients who object and clients who do not. This separates the meeting from the person."
         } },
       { id: "inference_holds", label: "Inference if the mechanism holds",
         prompt: "How does treating the rival as a mechanism (rather than a nuisance) change what readers should believe?",
         example: {
-          q: "If selection itself is the mechanism, the gap is a feature of the labor-market institution, not a residual; policy attention shifts upstream.",
-          p: "If audience binding is the mechanism, the executive's flight is a rational response to credible commitments; agency is preserved within structure.",
-          c: "If civil society is the mechanism, consolidation has a constructible foundation; intervention has a target.",
-          i: "If discretion is a legitimacy resource, reform that strips discretion will degrade legitimacy; the trade-off is real."
+          q: "The performance advantage of embedded exchange can be produced by one party's behavior and at that party's expense. A positive correlation between ties and performance is then not evidence that both sides benefit (pp. 561, 583).",
+          p: "Outside pressure would be partly the leader's own doing, so readers should credit it with less.",
+          c: "Associations would be partly a sign of confidence in democracy, so readers should credit them with less.",
+          i: "Some rule-citing would be for the observer, which says something about when caseworkers feel they must justify themselves."
         } },
       { id: "inference_fails", label: "Inference if the mechanism fails",
         prompt: "Does failure strengthen the preferred account (lateral support) or open a new question?",
         example: {
-          q: "Failure to find within-firm gaps strengthens the preferences account and rules out the pure-discrimination alternative.",
-          p: "Failure to find audience referencing in the trace would resurrect the domestic-coup explanation; the absence would itself be informative.",
-          c: "Failure of the matched-pair contrast would resurrect the economic account; the comparison is informative either way.",
-          i: "Failure to find variation across tenure would weaken the practice-theoretic reading and elevate the structural-script alternative."
+          q: "If ties still predicted higher receipts after the distributor's choices were accounted for, the search benefit would remain the better explanation, and the extra resources could be read as rational.",
+          p: "With no sign of an earlier plan, the preferred account gains support and the reverse account loses it.",
+          c: "If the older associations matter as much as the newer ones, the preferred account gains support.",
+          i: "If explanations do not change as the observer becomes familiar, the preferred account gains support."
         } }
     ]
   },
@@ -1285,34 +1285,34 @@ const SECTIONS = [
       { id: "breakdown_specs", label: "Two conditions under which your account should attenuate or break down",
         prompt: "State them now. If they don't behave that way, that's information.",
         example: {
-          q: "(1) In piece-rate occupations the gap should attenuate. (2) Where bidding is anonymized the gap should disappear.",
-          p: "(1) In a comparable case where audience signals are absent the trace should not reproduce. (2) Where the executive faces low audience costs flight should not follow pressure.",
-          c: "(1) In cases without civil-society pre-density the consolidation pattern should not appear. (2) In cases with civil society but acute economic shock consolidation should be unstable.",
-          i: "(1) Where caseworker-client trust is uncontested the script-elaboration pattern should attenuate. (2) Where rules are formally suspended the discretion-as-legitimacy reading should not recur."
+          q: "The authors' two scope conditions (p. 563) say where to look. (1) Where the value of the goods is certain, neither side would pay a premium to a known partner. (2) Where neither party can unilaterally influence the other's success, the dynamic could not be observed. The authors state these conditions but do not test them.",
+          p: "(1) In a similar case with pressure but no costly commitment, the leader should stay. (2) Where the leader has no information about the commitment, it should not affect the decision.",
+          c: "(1) Where associations were controlled by the old regime, they should not help. (2) Where elected government was never threatened, their number should make little difference.",
+          i: "(1) Where clients accept decisions, the extra explanation should disappear. (2) Where caseworkers have no choice of rule, objections should not change what they cite."
         } },
       { id: "aux_predictions", label: "Two auxiliary predictions",
         prompt: "Empirical implications of the mechanism, not of the headline result (Elster's support-from-below).",
         example: {
-          q: "(1) Gap widens with signal noise. (2) Gap is mediated by hours-flexibility availability.",
-          p: "(1) Audience-credible language appears in the executive's trace material. (2) Trace timing aligns with audience-signal timing.",
-          c: "(1) Consolidation is most robust where civil society predates the transition by a generation. (2) Civil-society effects are mediated by post-transition party formation.",
-          i: "(1) Script elaboration tracks contested-trust conditions. (2) Improvisation is concentrated in encounters where role expectations diverge."
+          q: "(1) Prior ties predict resources: with team controls, doubling ties goes with an 11.8% larger budget and 17.6% more opening screens (p. 577). (2) If those resources are overallocated, they should pay off less: films with deeper ties gain less from additional opening screens (unreported models, p. 584).",
+          p: "(1) Close advisers should discuss the same commitments. (2) Preparations to leave should speed up after the commitment is made.",
+          c: "(1) Associations with members across regions should matter more than local ones. (2) Their leaders should appear in accounts of the crises.",
+          i: "(1) Experienced caseworkers should have a wider set of rules to draw on. (2) Written notes should be longer after contested meetings."
         } },
       { id: "sensitivity_analysis", label: "Sensitivity move tied to a named identifying assumption",
         prompt: "<a href=\"https://doi.org/10.1111/rssb.12348\" target=\"_blank\" rel=\"noopener\">Cinelli–Hazlett</a> for selection-on-observables; <a href=\"https://doi.org/10.1093/restud/rdad018\" target=\"_blank\" rel=\"noopener\">Rambachan–Roth</a> or pre-trend examination for DiD; first-stage F and exclusion-restriction sensitivity for IV; deviant-case analysis for case-comparative; structured analytic memos and member-checking for interpretive; transparent process-tracing test priors for within-case work.",
         example: {
-          q: "Cinelli–Hazlett benchmark: confounders would need to explain ~12% of both treatment and outcome residual variance to overturn the result.",
-          p: "Posterior on the smoking-gun test is reported; the test would have to be wrong with probability above 0.4 to reverse the inference.",
-          c: "Two deviant cases analyzed in depth; both were misclassified on the moderating variable — re-coding strengthens the comparison.",
-          i: "Analytic memos shared with three field informants; one substantive correction adopted, documented in the appendix."
+          q: "The named assumption is that the instruments affect receipts only through screens and timing. The authors report that they cannot reject a direct effect of the distributor's lagged release timing (p. 574). They also drop films with prior producer–distributor ties, to set aside in-house productions, development deals and sequels, and the coefficient stays negative (–.316; Model 13, p. 581).",
+          p: "The named assumption is that the surviving papers are representative. State how likely each piece of evidence would be if the rival account were true, before reading the archive.",
+          c: "The named assumption is that paired countries are alike in what matters. Study in depth the pairs that do not fit, and report what they change.",
+          i: "The named assumption is that the researcher has understood what caseworkers meant. Take the reading back to them, and report where they disagree."
         } },
       { id: "ols_iv_direction", label: "Expected direction of bias if the identifying assumption fails",
         prompt: "In what direction does bias run if your identifying assumption fails? Your case selection, sampling, comparison logic, instrument, or research design each carry assumptions that, if wrong, push your evidence in a particular direction. Name the direction; check whether your other evidence moves run with the bias or against it. (Quantitative work reporting OLS alongside an IV: state the expected direction of OLS bias before looking at the comparison, per <a href=\"https://doi.org/10.1002/smj.2995\" target=\"_blank\" rel=\"noopener\">Wolfolds &amp; Siegel</a>.)",
         example: {
-          q: "Affirmative bias expected — preferences-on-the-job correlate with gender, so OLS overstates the discrimination coefficient. IV should yield a smaller estimate.",
-          p: "If the smoking-gun test is biased, the bias runs toward confirming the audience-cost mechanism; failure to find the trace remains informative.",
-          c: "If case selection is biased toward consolidation cases, the civil-society effect is overstated; deviant-case inclusion runs against the bias.",
-          i: "If reflexivity has shaped the encounters in the direction of the preferred reading, the script-elaboration finding is overstated; the cross-tenure comparison runs against this."
+          q: "Upward, for the coefficient on ties. Screens and timing raise receipts and go with prior ties, so a model that omits them overstates what the relationship contributes. The estimate moves from .283 to –.431 once they enter (Models 8 and 9).",
+          p: "Toward the preferred account. Leaders who write memoirs may prefer to blame foreign governments, so documents written at the time should count for more.",
+          c: "Toward the preferred account if surviving democracies kept better records of their associations. Use sources written before the outcome was known.",
+          i: "Toward the preferred account if the researcher notices contested meetings more. Record routine meetings in the same detail."
         } }
     ]
   },
@@ -1326,42 +1326,42 @@ const SECTIONS = [
       { id: "q1", label: "1. Whose prior am I affirming in Move 1?",
         prompt: "Is the replication target precise enough to be falsified?",
         example: {
-          q: "Blau & Kahn (2017): the within-occupation wage gap, operationalized as the residual after standard controls. Falsifiable: my point estimate must lie within 25% of theirs.",
-          p: "Westad (2005): the temporal precedence of external pressure over major regime decisions. Falsifiable: the documented sequence in my case must show the same precedence.",
-          c: "Linz & Stepan (1996): pre-transition civil-society density predicts post-transition consolidation. Falsifiable: in my matched sample the correlation must reproduce.",
-          i: "Lipsky (1980): caseworkers describe their work as rule-bound and constraints feel binding. Falsifiable: I must find this self-description in my interviews."
+          q: "Readers of Uzzi (1996) and related studies, who expect embedded exchange to improve performance. The target can fail: the coefficient on prior ties must be positive and significant in a film-level model of box office receipts.",
+          p: "The standard history of the episode. The target can fail: the dated record must show pressure before the decision.",
+          c: "The comparative work on income. The target can fail: the income pattern must appear in these cases with independent coding.",
+          i: "The view that rules decide. The target can fail: caseworkers in this office must describe their work that way."
         } },
       { id: "q2", label: "2. What single inference does Move 2 license that Move 1 does not?",
         prompt: "One sentence.",
         example: {
-          q: "That the gap is a mixture of statistical-discrimination and preferences components, not a pure discrimination effect.",
-          p: "That the executive's flight responds to audience-credible commitments, not to raw external pressure alone.",
-          c: "That civil-society effects depend on associational density predating the transition by a generation, not on contemporaneous mobilization.",
-          i: "That the role-script is invoked as a legitimacy resource by the caseworker, not merely as a constraint imposed on them."
+          q: "That differences in team size, experience and past performance explain part of the association between ties and receipts, but not all of it.",
+          p: "That pressure without a costly commitment did not move the leader.",
+          c: "That countries with similar incomes can have different outcomes, and that associations mark the difference.",
+          i: "That caseworkers choose among rules when they explain a decision."
         } },
       { id: "q3", label: "3. How does Move 3 reconcile the two?",
         prompt: "One sentence, and name the form: a boundary (the prior holds in one regime, yours in another) or a bias (the design isolates the surviving mechanism). Without becoming a fishing expedition.",
         example: {
-          q: "By interacting gender with signal noise: the gap is concentrated where productivity signals are noisy; preferences and discrimination both operate, in different regimes.",
-          p: "By tracing the audience-signal–pressure–decision sequence beat by beat in the documented record; both pressure and audience binding are active, the latter is decisive.",
-          c: "By comparing matched cases that differ on civil-society density: density is the difference-maker, holding economic development constant.",
-          i: "By contrasting tenure cohorts: the role-script and improvisation co-produce one another, with new caseworkers reading the script as constraint and senior ones as resource."
+          q: "As a bias: the positive association arises because distributors give more resources to films from prior partners, and once those choices are accounted for, deeper ties go with lower receipts.",
+          p: "As a boundary: pressure produces the decision once it is credible, and not before.",
+          c: "As a boundary: associations matter at low incomes, and the income pattern holds elsewhere.",
+          i: "As a boundary: rules settle routine meetings, and caseworkers use them as justification in contested ones."
         } },
       { id: "q4", label: "4. Which alternative am I treating as theory, and which am I ruling out? On what basis?",
         prompt: "One sentence.",
         example: {
-          q: "Statistical discrimination is treated as theory; pure preferences is ruled out by within-firm variation. Selection into hours is bracketed by design.",
-          p: "Audience-cost binding is treated as theory; pure domestic-coup is ruled out by external referencing in the documentary record.",
-          c: "Civil-society density is the theorized mechanism; pure economic development is ruled out by matched-pair contrast.",
-          i: "Practice-theoretic improvisation is the theorized mechanism; pure rule-following is ruled out by tenure-cohort variation."
+          q: "Rule in the distributor's own allocation, because it can produce the advantage; rule out better selection, because it cannot explain a negative coefficient on ties once allocation is accounted for. Enforcement plays a minor role here because both sides are paid a percentage of gross receipts (p. 570, note 5).",
+          p: "Credible commitment is treated as theory. The standing-plan account would be ruled out if the timing does not match the calendar.",
+          c: "Associations are treated as theory. Income alone would be ruled out if outcomes differ between countries matched on income.",
+          i: "Rules as justification is treated as theory. Pure rule-following would be ruled out if the same type of case is explained differently."
         } },
       { id: "q5", label: "5. What result, if I observed it, would force me to abandon the preferred account?",
         prompt: "One sentence. If you cannot answer this, the account is not yet falsifiable.",
         example: {
-          q: "If within-firm wage variation between equivalent men and women is null in well-measured tasks, the discrimination account collapses to preferences.",
-          p: "If the documented record contains no audience referencing in the 48-hour window, the audience-cost account collapses to domestic-only.",
-          c: "If matched cases on civil-society density show no consolidation difference, the civil-society account collapses to economic development.",
-          i: "If senior and junior caseworkers invoke the role-script identically, the practice-theoretic reading collapses to structural script."
+          q: "A coefficient on prior ties that stays positive after budgets, opening screens and release dates are accounted for.",
+          p: "Dated evidence that the leader had decided to leave before any commitment was made.",
+          c: "No difference in outcomes between paired countries that differ in associations.",
+          i: "Caseworkers giving the same explanation whether or not the client objects."
         } }
     ]
   },
@@ -1553,19 +1553,19 @@ function renderIntro() {
       <h3>How to use this template</h3>
       <p>You will move through eight sections. Each prompts you to articulate one part of the contribution. Sections you cannot answer honestly are the ones most worth working on.</p>
       <p>The sections build the two artifacts the book asks for at this stage: the <strong>Elster diagram</strong> and its design brief (Chapter 3), and the <strong>three-move architecture</strong> — replicate, diverge, reconcile (Chapter 4). The book carries the argument; this tool makes you write it down.</p>
-      <p>Each section has an <strong>Illustrations across traditions</strong> toggle. Each illustration shows what the section's move looks like in a different methodological idiom — quantitative, process-tracing, case-comparative, interpretive — so researchers across traditions can locate themselves in the architecture. The illustrations are examples, not canonical statements; if your work sits closer to organization studies, strategy, history, or another tradition not directly named, read the closest illustration as a translation prompt rather than a template.</p>
+      <p>Each section has an <strong>Illustrations across traditions</strong> toggle, with one worked example for each of four traditions.</p>
+      <p><strong>One example is a published study.</strong> The quantitative answers describe Sorenson and Waguespack (2006), on film distributors and producers. Page and table numbers refer to that article. Answers marked <em>Inferred</em> are a reading of it, not a claim the authors make.</p>
+      <p><strong>Three examples are hypothetical.</strong> The process-tracing, case-comparison and interpretive studies were invented for this tool. They report no findings and should not be cited. (Corrected 28 December 2026: earlier versions did not say this, and attached invented studies to published works.)</p>
       <p>Your responses are <strong>saved to this browser automatically</strong>. When you are done, export to Markdown or print as PDF.</p>
 
       <div class="references-block">
-        <h4>References cited in illustrations and prompts</h4>
-        <p>Blau, F. D., &amp; Kahn, L. M. (2017). <em>The Gender Wage Gap: Extent, Trends, and Explanations</em>. <a href="https://www.aeaweb.org/articles?id=10.1257/jel.20160995" target="_blank" rel="noopener">Journal of Economic Literature 55(3)</a>.</p>
+        <h4>References</h4>
         <p>Cinelli, C., &amp; Hazlett, C. (2020). <em>Making Sense of Sensitivity: Extending Omitted Variable Bias</em>. <a href="https://doi.org/10.1111/rssb.12348" target="_blank" rel="noopener">JRSS-B 82(1)</a>.</p>
         <p>Elster, J. (1989). <em>Nuts and Bolts for the Social Sciences</em>. Cambridge University Press.</p>
         <p>Elster, J. (2015). <em>Explaining Social Behavior: More Nuts and Bolts for the Social Sciences</em> (2nd ed.). Cambridge University Press.</p>
-        <p>Linz, J. J., &amp; Stepan, A. (1996). <em>Problems of Democratic Transition and Consolidation</em>. <a href="https://www.press.jhu.edu/books/title/2194/problems-democratic-transition-and-consolidation" target="_blank" rel="noopener">Johns Hopkins UP</a>.</p>
-        <p>Lipsky, M. (1980). <em>Street-Level Bureaucracy: Dilemmas of the Individual in Public Services</em>. <a href="https://www.russellsage.org/publications/book/street-level-bureaucracy" target="_blank" rel="noopener">Russell Sage Foundation</a>.</p>
         <p>Rambachan, A., &amp; Roth, J. (2023). <em>A More Credible Approach to Parallel Trends</em>. <a href="https://doi.org/10.1093/restud/rdad018" target="_blank" rel="noopener">Review of Economic Studies 90(5)</a>.</p>
-        <p>Westad, O. A. (2005). <em>The Global Cold War: Third World Interventions and the Making of Our Times</em>. <a href="https://www.cambridge.org/9780521853644" target="_blank" rel="noopener">Cambridge UP</a>.</p>
+        <p>Sorenson, O., &amp; Waguespack, D. M. (2006). <em>Social Structure and Exchange: Self-confirming Dynamics in Hollywood</em>. <a href="https://doi.org/10.2189/asqu.51.4.560" target="_blank" rel="noopener">Administrative Science Quarterly 51(4)</a>, 560–589.</p>
+        <p>Uzzi, B. (1996). <em>The Sources and Consequences of Embeddedness for the Economic Performance of Organizations: The Network Effect</em>. <a href="https://doi.org/10.2307/2096399" target="_blank" rel="noopener">American Sociological Review 61(4)</a>, 674–698. Cited here as Sorenson and Waguespack cite it.</p>
         <p>Wolfolds, S. E., &amp; Siegel, J. (2019). <em>Misaccounting for Endogeneity</em>. <a href="https://doi.org/10.1002/smj.2995" target="_blank" rel="noopener">Strategic Management Journal 40(3)</a>.</p>
       </div>
     </div>
@@ -1805,50 +1805,50 @@ function renderThreeModel(s) {
   const fields = [
     { id: "m1_spec", label: "Evidence move", prompt: "How will the prior pattern be reproduced in your work? What part of your case material, your data, or your analytic apparatus replicates the prior finding?",
       example: {
-        q: "Same panel and outcome construct as the prior; cross-sectional OLS with industry and year fixed effects.",
-        p: "Within-case identification of the precedence pattern: documentary timeline showing pressure-then-decision, mirroring the prior's sequence.",
-        c: "Re-coding of the prior's cases on the focal construct using my data; correlation reproduces in the same direction.",
-        i: "Field interviews and shadowing identify the role-script self-description that the prior account expects; recurs across informants."
-      } },
+          q: "OLS on 5,065 films: logged box office receipts on logged prior ties, with rating, U.S. production, and distributor, genre and year fixed effects (Model 7, Table 4).",
+          p: "Build a dated timeline from cables, memoirs and interviews. Check whether pressure came before the decision, as the standard history says.",
+          c: "Code income and outcome for the prior study's cases with your own sources, and check that the pattern appears again.",
+          i: "Interview caseworkers about how decisions are made, and record how they describe the rules."
+        } },
     { id: "m1_inf", label: "What this establishes", prompt: "What does this evidence move establish? What does it commit your reader to believe before the divergence is introduced?",
       example: {
-        q: "The established gender-wage-gap finding holds in this sample at comparable magnitude.",
-        p: "External pressure precedes major decisions in the case, as the prior account predicts.",
-        c: "Civil-society density correlates with consolidation in the matched sample, reproducing the prior.",
-        i: "Caseworkers describe their work as rule-bound, recognizable as the role-script the prior account specifies."
-      } }
+          q: "The field's result holds here: films with deeper prior ties to the distributor sell more. The coefficient on ties is .612.",
+          p: "Would establish that the accepted sequence holds in this case: pressure, then decision.",
+          c: "Would establish that the income pattern holds in these cases with independent coding.",
+          i: "Would establish that caseworkers here describe their work as the prior account does."
+        } }
   ];
   const fields2 = [
     { id: "m2_spec", label: "Evidence move", prompt: "Move 2 is the reader's best honest attempt under received practice — what the field would conclude with the constructs and comparisons it already trusts. What conditional, moderator, partition, or construct makes the divergence appear, and where in your case material, data, or comparison structure does it reveal itself?",
       example: {
-        q: "Decompose the gap by signal noise: high-noise occupations vs low-noise piece-rate occupations, holding observable controls constant.",
-        p: "Identify a 12-hour window in which audience-credible signals are absent; observe whether pressure alone produces the same decision.",
-        c: "Pair matched cases differing on civil-society density but matched on economic development; compare consolidation outcomes.",
-        i: "Compare caseworker tenure cohorts: junior cohort treats the script as constraint; senior cohort treats it as resource."
-      } },
+          q: "Add what a careful reader would ask for: the number of principals, their average experience, and their observable past performance (Model 8, Table 4).",
+          p: "Within the timeline, find a stretch when outside pressure was high but no one had made a commitment that would be costly to abandon. Ask whether the leader moved toward leaving.",
+          c: "Pair countries that had similar incomes at transition but different numbers of independent associations. Compare outcomes within each pair.",
+          i: "Sit in on meetings, and compare what caseworkers do with what they said in interviews."
+        } },
     { id: "m2_inf", label: "What this establishes", prompt: "What does this evidence move newly establish? What does it commit your reader to update?",
       example: {
-        q: "The headline gap is a mixture; its weight depends on signal noise in a theoretically predicted way.",
-        p: "Pressure alone is insufficient; audience-credible signals are decisive in the absence-window.",
-        c: "Civil-society density is the difference-maker net of economic development.",
-        i: "The script is invoked differently across tenure; structure is sedimented practice, not a static constraint."
-      } }
+          q: "The coefficient on ties falls from .612 to .283 but stays positive and significant. Differences between production teams account for a little more than half of the association, not all of it (p. 578).",
+          p: "If the leader stayed put during that stretch, pressure alone was not enough to produce the decision.",
+          c: "If outcomes differ within pairs, income alone does not account for them.",
+          i: "If caseworkers choose which rule to cite, the rules do not settle the decision by themselves."
+        } }
   ];
   const fields3 = [
     { id: "m3_spec", label: "Evidence move", prompt: "The reconciliation takes one of two forms. A boundary: a condition or partition under which the prior holds in one regime and your result in the other. Or a bias: a design, comparison, or reading that isolates the surviving mechanism. Say which, and say it before the analysis is complete.",
       example: {
-        q: "Stratify by signal-noise quantile: low-noise subsample reproduces the prior result attenuated; high-noise subsample reveals the discrimination component.",
-        p: "Trace the audience-signal–pressure–decision sequence beat by beat; both pressure and audience binding are active, the latter is decisive.",
-        c: "Across the matched pairs: civil society dominates where economic development is held constant; both matter, in nested order.",
-        i: "Tenure-cohort contrast as evidence: junior caseworkers read the script as constraint, senior caseworkers as resource. Both readings are correct, in different practice regimes."
-      } },
+          q: "A bias. Bring in what the distributor does after the exchange: opening screens and release timing. Because distributors choose both, instrument them with the total number of available screens and the timing of the distributor's last release in the same genre (2SLS; Model 9, Table 4).",
+          p: "A boundary. Trace pressure, commitment and decision in order, and compare the leader's conduct before and after the first commitment that was costly to abandon.",
+          c: "A boundary. Compare pairs at low and high incomes, and ask whether associations matter in both.",
+          i: "A boundary. Compare meetings in which the client accepts the decision with meetings in which the client objects."
+        } },
     { id: "m3_inf", label: "What this establishes", prompt: "How do the two findings coexist? What is the theoretical mechanism that makes the reconciliation hold?",
       example: {
-        q: "Statistical discrimination and preferences both operate, in different signal regimes; the prior account holds where signals are clean, the new account binds where signals are noisy.",
-        p: "Pressure and audience-cost binding are jointly necessary; the prior account holds the macro-pattern, the new account specifies the within-case mechanism.",
-        c: "Civil society and economic development are jointly necessary, in nested order; the prior account is right that both matter, the new contribution specifies the priority.",
-        i: "Role-script and improvisation co-produce the legitimacy of the encounter; the prior account holds for the surface description, the new account specifies the practice underneath."
-      } }
+          q: "The coefficient on ties turns negative (–.431): doubling prior ties goes with 25.9% lower expected receipts. The two findings coexist because distributors give these films more marketing and better dates, and the authors conclude that this produces the advantage in the first two models (p. 579).",
+          p: "Would show pressure mattering only once it was credible. The standard history keeps the sequence; the new account supplies the condition.",
+          c: "Would show associations mattering where income is low and adding little where it is high. The income pattern then holds in one range and the new one in the other.",
+          i: "Would show rules settling routine meetings and serving as justification in contested ones. The two descriptions then belong to different meetings."
+        } }
   ];
 
   return `
@@ -1904,13 +1904,13 @@ function illGrid(ex) {
     return '<div class="ill"><div class="body">' + escapeHtml(ex) + '</div></div>';
   }
   const rows = [
-    { tag: "Quantitative",       text: ex.q || "" },
-    { tag: "Process tracing",    text: ex.p || "" },
-    { tag: "Case-comparative",   text: ex.c || "" },
-    { tag: "Interpretive",       text: ex.i || "" }
+    { tag: "Published study · Sorenson & Waguespack (2006) · quantitative", text: ex.q || "" },
+    { tag: "Hypothetical · process tracing", text: ex.p || "" },
+    { tag: "Hypothetical · case comparison", text: ex.c || "" },
+    { tag: "Hypothetical · interpretive", text: ex.i || "" }
   ];
   return rows.filter(r => r.text).map(r =>
-    '<div class="ill"><span class="tag">' + r.tag + '</span><div class="body">' + escapeHtml(r.text) + '</div></div>'
+    '<div class="ill"><span class="tag">' + escapeHtml(r.tag) + '</span><div class="body">' + escapeHtml(r.text) + '</div></div>'
   ).join("");
 }
 
